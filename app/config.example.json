@@ -1,0 +1,14 @@
+{
+  "profile": "<your Akeyless CLI profile name>",
+  "item_filter": "<Akeyless producer path that holds your MySQL dev-access items>",
+  "cert_issuer": "<Akeyless certificate issuer path for database access>",
+  "gateway_url": "<Akeyless gateway REST URL>",
+  "ssh_gateway": "<SSH gateway host:port used for the tunnel>",
+  "targets": [
+    {
+      "group": "<group name shown above the buttons>",
+      "label": "<button label>",
+      "name": "<full Akeyless producer item path for that database>"
+    }
+  ]
+}

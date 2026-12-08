@@ -1,0 +1,7 @@
+auth.json
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+config.json
+app/config.json
